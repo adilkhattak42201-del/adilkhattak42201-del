@@ -49,12 +49,9 @@ open_to:             Internships Â· Collaborations Â· Freelance automation p
 <table>
   <tr>
     <td width="50%"><a href="https://github.com/adilkhattak42201-del/ClassIQ-AI"><img src="./assets/p-classiq.svg" width="100%" alt="ClassIQ AI â€” Institution Management System (Built)" /></a></td>
-    <td width="50%"><a href="https://github.com/adilkhattak42201-del/AI-Hospital-Receptionist"><img src="./assets/p-receptionist.svg" width="100%" alt="AI Hospital Receptionist â€” n8n (Built)" /></a></td>
+    <td width="50%"><a href="https://github.com/adilkhattak42201-del/al-shifa-clinic-ai-voice-receptionist"><img src="./assets/p-receptionist.svg" width="100%" alt="AI Hospital Receptionist â€” n8n (Built)" /></a></td>
   </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/adilkhattak42201-del/Gmail-Intelligence-Agent"><img src="./assets/p-gmail.svg" width="100%" alt="Gmail Intelligence Agent (In Progress)" /></a></td>
-    <td width="50%"><a href="https://github.com/adilkhattak42201-del/Super-AI-Assistant"><img src="./assets/p-assistant.svg" width="100%" alt="Super AI Assistant (In Progress)" /></a></td>
-  </tr>
+  
 </table>
 
 <p align="center"><sub>ðŸŸ¢ Built &nbsp;Â·&nbsp; ðŸŸ¡ In Progress &nbsp;Â·&nbsp; ðŸŸ£ Expanding â€” every status is the real, current state of the build.</sub></p>
@@ -67,7 +64,7 @@ open_to:             Internships Â· Collaborations Â· Freelance automation p
 <table>
   <tr>
     <td width="50%"><a href="https://github.com/adilkhattak42201-del/SZABIST-Coursework"><img src="./assets/a-szabist.svg" width="100%" alt="SZABIST ZABTech coursework" /></a></td>
-    <td width="50%"><a href="https://github.com/adilkhattak42201-del/SMIT-Assignments"><img src="./assets/a-smit.svg" width="100%" alt="SMIT assignments" /></a></td>
+    
   </tr>
 </table>
 
@@ -78,7 +75,7 @@ open_to:             Internships Â· Collaborations Â· Freelance automation p
 
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/adilkhattak42201-del/Data-Science-ML-Lab"><img src="./assets/l-mllab.svg" width="100%" alt="Data Science & ML Lab" /></a></td>
+    
     <td width="50%"><img src="./assets/l-learning.svg" width="100%" alt="Currently learning" /></td>
   </tr>
 </table>
