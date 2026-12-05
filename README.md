@@ -60,6 +60,25 @@ open_to:             Internships · Collaborations · Freelance automation proje
 
 <br/>
 
+<img src="./assets/h-ds.svg" width="100%" alt="Data Science & Machine Learning" />
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/adilkhattak42201-del/Customer-Churn-Prediction"><img src="./assets/p-churn.svg" width="100%" alt="Customer Churn (Built)" /></a></td>
+    <td width="50%"><a href="https://github.com/adilkhattak42201-del/Data-Science-Practice"><img src="./assets/p-dspractice.svg" width="100%" alt="Data Science Practice (Built)" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/adilkhattak42201-del/Heart-Disease-Prediction"><img src="./assets/p-heart.svg" width="100%" alt="Heart Disease Risk (Built)" /></a></td>
+    <td width="50%"><a href="https://github.com/adilkhattak42201-del/License-Plate-Detection"><img src="./assets/p-license.svg" width="100%" alt="License Plate Detection (Built)" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/adilkhattak42201-del/Sentiment-Analysis"><img src="./assets/p-sentiment.svg" width="100%" alt="Sentiment Analysis (Built)" /></a></td>
+    <td width="50%"><a href="https://github.com/adilkhattak42201-del/Time-Series-Analysis"><img src="./assets/p-timeseries.svg" width="100%" alt="Time Series Analysis (Built)" /></a></td>
+  </tr>
+</table>
+
+<br/>
+
 <img src="./assets/h-assignments.svg" width="100%" alt="Academic Work & Assignments" />
 
 <table>
