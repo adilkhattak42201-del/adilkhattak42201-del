@@ -52,6 +52,10 @@ open_to:             Internships Â· Collaborations Â· Freelance automation p
     <td width="50%"><a href="https://github.com/adilkhattak42201-del/al-shifa-clinic-ai-voice-receptionist"><img src="./assets/p-receptionist.svg" width="100%" alt="AI Hospital Receptionist â€” n8n (Built)" /></a></td>
   </tr>
   
+  <tr>
+    <td width="50%"><a href="https://github.com/adilkhattak42201-del/markhor-ai-security-guard"><img src="./assets/p-markhor.svg" width="100%" alt="MARKHOR AI — Windows Security Guard (In Progress)" /></a></td>
+    <td width="50%"></td>
+  </tr>
 </table>
 
 <p align="center"><sub>ðŸŸ¢ Built &nbsp;Â·&nbsp; ðŸŸ¡ In Progress &nbsp;Â·&nbsp; ðŸŸ£ Expanding â€” every status is the real, current state of the build.</sub></p>
