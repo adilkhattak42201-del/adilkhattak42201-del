@@ -50,6 +50,10 @@ open_to:             Internships · Collaborations · Freelance automation proje
     <td width="50%"><a href="https://github.com/adilkhattak42201-del/markhor-ai-security-guard"><img src="./assets/p-markhor.svg" width="100%" alt="Markhor AI — Windows Security Guard (In Progress)" /></a></td>
     <td width="50%"><a href="https://github.com/adilkhattak42201-del/saylani-dastar-khan-n8n-ai-agent"><img src="./assets/p-saylani.svg" width="100%" alt="Saylani Dastar Khan — AI Restaurant Agent (Built)" /></a></td>
   </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/adilkhattak42201-del/super-ai-assistant"><img src="./assets/p-superai.svg" width="100%" alt="Super AI — AI Chat Platform (Phase 6)" /></a></td>
+    <td width="50%"></td>
+  </tr>
 </table>
 
 <p align="center"><sub>🟢 Built &nbsp;·&nbsp; 🟡 In Progress &nbsp;·&nbsp; 🟣 Expanding — every status is the real, current state of the build.</sub></p>
