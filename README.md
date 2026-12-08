@@ -52,7 +52,7 @@ open_to:             Internships · Collaborations · Freelance automation proje
   </tr>
   <tr>
     <td width="50%"><a href="https://github.com/adilkhattak42201-del/super-ai-assistant"><img src="./assets/p-superai.svg" width="100%" alt="Super AI — AI Chat Platform (Phase 6)" /></a></td>
-    <td width="50%"></td>
+    <td width="50%"><a href="https://github.com/adilkhattak42201-del/nova-job-hunter-ai"><img src="./assets/p-nova.svg" width="100%" alt="NOVA Job Hunter AI (Built)" /></a></td>
   </tr>
 </table>
 
