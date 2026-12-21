@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="Let's build something amazing together. Available for internships and freelance projects. Hire me, let's connect.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#04100C"/>
+      <stop offset="0.55" stop-color="#071A14"/>
+      <stop offset="1" stop-color="#0B1220"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F8FAFC"/>
+      <stop offset="0.5" stop-color="#34D399"/>
+      <stop offset="1" stop-color="#FBBF24"/>
+    </linearGradient>
+    <linearGradient id="btn" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#34D399"/>
+      <stop offset="1" stop-color="#FBBF24"/>
+    </linearGradient>
+    <radialGradient id="glowG" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#34D399" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FBBF24" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#FBBF24" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#1B3A2F" stroke-width="1" opacity="0.4"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="250" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="250" rx="22" fill="url(#grid)"/>
+  <circle cx="120" cy="20" r="230" fill="url(#glowG)"/>
+  <circle cx="1080" cy="240" r="260" fill="url(#glowA)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="248.5" rx="21.25" fill="none" stroke="#1B3A2F" stroke-width="1.5"/>
+  <rect x="44" y="30" width="112" height="3" rx="1.5" fill="url(#btn)"/>
+
+  <g font-family="'Segoe UI', 'Inter', Arial, sans-serif">
+    <circle cx="51" cy="56" r="4" fill="#34D399">
+      <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="64" y="60" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="700" fill="#34D399" letter-spacing="1.8">OPEN TO WORK  ·  AVAILABLE FOR INTERNSHIPS &amp; FREELANCE PROJECTS</text>
+
+    <text x="44" y="118" font-size="40" font-weight="800" letter-spacing="-0.5" fill="url(#title)">LET'S BUILD SOMETHING</text>
+    <text x="44" y="164" font-size="40" font-weight="800" letter-spacing="-0.5" fill="url(#title)">AMAZING TOGETHER</text>
+
+    <text x="46" y="200" font-size="15" font-weight="500" fill="#CBD5E1">AI Agents  ·  n8n &amp; Vapi Automation  ·  Python  ·  Machine Learning &amp; NLP  ·  Data-Driven Software</text>
+
+    <g font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="600">
+      <circle cx="48.5" cy="226" r="3.5" fill="#34D399"/>
+      <text x="59" y="230" fill="#94A3B8">REPLIES TO EVERY MESSAGE</text>
+      <circle cx="270.5" cy="226" r="3.5" fill="#FBBF24"/>
+      <text x="281" y="230" fill="#94A3B8">KARACHI, PAKISTAN  ·  REMOTE WORLDWIDE</text>
+    </g>
+  </g>
+
+  <!-- right CTA card -->
+  <g transform="translate(852 52)">
+    <rect x="0" y="0" width="304" height="148" rx="18" fill="#06120E" stroke="#1B3A2F" stroke-width="1.5"/>
+    <rect x="16" y="16" width="272" height="40" rx="12" fill="url(#btn)"/>
+    <text x="152" y="42" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="800" letter-spacing="0.8" fill="#04100C">HIRE ME  |  LET'S CONNECT</text>
+
+    <g font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#A7F3D0">
+      <rect x="16" y="68" width="130" height="28" rx="14" fill="#0B1F17" stroke="#1B3A2F"/>
+      <text x="81" y="86" text-anchor="middle">LinkedIn</text>
+      <rect x="154" y="68" width="134" height="28" rx="14" fill="#0B1F17" stroke="#1B3A2F"/>
+      <text x="221" y="86" text-anchor="middle" fill="#FDE68A">Fiverr</text>
+      <rect x="16" y="104" width="130" height="28" rx="14" fill="#0B1F17" stroke="#1B3A2F"/>
+      <text x="81" y="122" text-anchor="middle">GitHub</text>
+      <rect x="154" y="104" width="134" height="28" rx="14" fill="#0B1F17" stroke="#1B3A2F"/>
+      <text x="221" y="122" text-anchor="middle" fill="#FDE68A">Email</text>
+    </g>
+  </g>
+</svg>
