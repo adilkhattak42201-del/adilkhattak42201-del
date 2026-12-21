@@ -30,6 +30,8 @@ ask_me_about:        [n8n workflows, AI receptionists, Python, Pandas, Scikit-Le
 open_to:             Internships · Collaborations · Freelance automation projects
 ```
 
+<img src="./assets/pipeline.svg" width="100%" alt="How I build: data, Pandas and NumPy, machine learning and deep learning, agentic AI, n8n and WhatsApp automation, live product" />
+
 <br/>
 
 <img src="./assets/h-skills.svg" width="100%" alt="Skills & Expertise" />
@@ -60,6 +62,10 @@ open_to:             Internships · Collaborations · Freelance automation proje
 <p align="center"><sub>🟢 Built &nbsp;·&nbsp; 🟡 In Progress &nbsp;·&nbsp; 🟣 Expanding — every status is the real, current state of the build.</sub></p>
 
 <p align="center"><sub>🟢 Live now: <a href="https://spice-route-six.vercel.app"><b>Spice Route</b></a> — video-first restaurant storefront + WhatsApp AI ordering agent (text + voice notes) · <a href="https://github.com/adilkhattak42201-del/spice-route">source code</a></sub></p>
+
+<p align="center">
+  <a href="https://spice-route-six.vercel.app"><img src="./assets/spice-route-showcase.png" width="100%" alt="Spice Route — live AI WhatsApp ordering agent, owner dashboard and voice-note order updates" /></a>
+</p>
 
 <br/>
 
@@ -153,6 +159,10 @@ open_to:             Internships · Collaborations · Freelance automation proje
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=adilkhattak42201-del&hide_border=true&background=06120E&ring=34D399&fire=FBBF24&currStreakLabel=34D399&sideLabels=CBD5E1&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8&stroke=1B3A2F" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img width="62%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adilkhattak42201-del&layout=compact&langs_count=8&hide=html,css&bg_color=06120E&title_color=34D399&text_color=CBD5E1&border_color=1B3A2F&card_width=560" alt="Most used languages" />
 </p>
 
 <br/>
