@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=34D399&center=true&vCenter=true&width=640&lines=Autonomous+AI+Agents+%E2%80%A2+Agentic+Workflows;Voice+AI+Receptionists+with+n8n;Institution+Management+Software;Python+%E2%80%A2+Machine+Learning+%E2%80%A2+NLP" alt="Typing animation" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=34D399&center=true&vCenter=true&width=640&lines=Autonomous+AI+Agents+%E2%80%A2+Agentic+Workflows;Live+WhatsApp+AI+Ordering+Agent;Voice+AI+Receptionists+with+n8n;Institution+Management+Software;Python+%E2%80%A2+Machine+Learning+%E2%80%A2+NLP" alt="Typing animation" /></a>
 </p>
 
 <p align="center">
@@ -24,6 +24,7 @@ I'm **Muhammad Adil**, an AI & Data Science Engineering student from **Karachi, 
 ```yaml
 currently_studying:  AI & Data Science Engineering @ SZABIST ZABTech · IT Training @ SMIT
 currently_building:  Markhor AI (security guard) · Super AI Assistant
+live_product:        Spice Route — spice-route-six.vercel.app
 core_focus:          [Agentic AI, Voice AI, Machine Learning, NLP, Workflow Automation]
 ask_me_about:        [n8n workflows, AI receptionists, Python, Pandas, Scikit-Learn]
 open_to:             Internships · Collaborations · Freelance automation projects
@@ -57,6 +58,8 @@ open_to:             Internships · Collaborations · Freelance automation proje
 </table>
 
 <p align="center"><sub>🟢 Built &nbsp;·&nbsp; 🟡 In Progress &nbsp;·&nbsp; 🟣 Expanding — every status is the real, current state of the build.</sub></p>
+
+<p align="center"><sub>🟢 Live now: <a href="https://spice-route-six.vercel.app"><b>Spice Route</b></a> — video-first restaurant storefront + WhatsApp AI ordering agent (text + voice notes) · <a href="https://github.com/adilkhattak42201-del/spice-route">source code</a></sub></p>
 
 <br/>
 
@@ -108,7 +111,7 @@ open_to:             Internships · Collaborations · Freelance automation proje
 <img src="./assets/h-stack.svg" width="100%" alt="Tech Stack" />
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,html,css,git,github,vscode,linux&theme=dark" alt="Core languages and tools" />
+  <img src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,tailwind,fastapi,supabase,git,github,vscode,linux&theme=dark" alt="Core languages and tools" />
 </p>
 
 <p align="center">
@@ -121,6 +124,13 @@ open_to:             Internships · Collaborations · Freelance automation proje
   <img src="https://img.shields.io/badge/Gmail_API-071A14?style=flat-square&logo=gmail&logoColor=FB923C" />
   <img src="https://img.shields.io/badge/Generative_AI-071A14?style=flat-square&logo=openai&logoColor=2DD4BF" />
   <img src="https://img.shields.io/badge/AI_Agents-071A14?style=flat-square&logo=probot&logoColor=2DD4BF" />
+  <img src="https://img.shields.io/badge/Next.js-071A14?style=flat-square&logo=nextdotjs&logoColor=F8FAFC" />
+  <img src="https://img.shields.io/badge/React-071A14?style=flat-square&logo=react&logoColor=2DD4BF" />
+  <img src="https://img.shields.io/badge/TypeScript-071A14?style=flat-square&logo=typescript&logoColor=60A5FA" />
+  <img src="https://img.shields.io/badge/Supabase-071A14?style=flat-square&logo=supabase&logoColor=34D399" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-071A14?style=flat-square&logo=tailwindcss&logoColor=38BDF8" />
+  <img src="https://img.shields.io/badge/FastAPI-071A14?style=flat-square&logo=fastapi&logoColor=2DD4BF" />
+  <img src="https://img.shields.io/badge/WhatsApp_API-071A14?style=flat-square&logo=whatsapp&logoColor=34D399" />
 </p>
 
 <br/>
