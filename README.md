@@ -109,7 +109,7 @@ open_to:             Internships · Collaborations · Freelance automation proje
 - **Solution:** A live multi-cuisine restaurant storefront (Karachi) with a video-first 3D-perspective stage, plus a WhatsApp AI agent that understands text and voice notes in Urdu, English and Roman Urdu — taking orders, saving them and sending status updates.
 - **Key features:** Video-first hero reel &amp; hover-to-play dish videos · live menu search and category filters · cart drawer + server-validated checkout and coupons · WhatsApp ordering agent with voice-note understanding · public order tracking + automatic WhatsApp updates · admin dashboard for menu, orders, riders, coupons and WhatsApp status · Cash on Delivery.
 - **Tech stack:** `Next.js 16` · `React 19` · `TypeScript` · `Tailwind CSS` · `Supabase (PostgreSQL)` · `Gemini API` · `WhatsApp Business API`
-- **Links:** [Live demo](https://spice-route-six.vercel.app) · [Repository](https://github.com/adilkhattak42201-del/spice-route) · [Screenshots](https://github.com/adilkhattak42201-del/spice-route/tree/main/docs/screenshots)
+- **Links:** [Live demo](https://spice-route-six.vercel.app) · [Repository](https://github.com/adilkhattak42201-del/spice-route) · [Screenshots](https://github.com/adilkhattak42201-del/spice-route/tree/master/docs/screenshots)
 
 ### 04 · AI Business Command Center — BI &amp; Automation Platform
 
