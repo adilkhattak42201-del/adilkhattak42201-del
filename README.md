@@ -362,6 +362,13 @@ open_to:             Internships · Collaborations · Freelance automation proje
   <sub>Available for Internships &amp; Freelance Projects &nbsp;·&nbsp; <b>HIRE ME | LET'S CONNECT</b></sub>
 </p>
 
+<!-- CV Download Section -->
+<p align="center">
+  <a href="https://raw.githubusercontent.com/adilkhattak42201-del/adilkhattak42201-del/main/assets/cv.pdf">
+    <img src="https://img.shields.io/badge/Download-CV-036666?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white" alt="Download CV">
+  </a>
+</p>
+
 <p align="center">
   <a href="https://www.linkedin.com/in/muhammad-adil-744b2a35a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://www.fiverr.com/adil_khan_42201"><img src="https://img.shields.io/badge/Fiverr-0E8A54?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr" /></a>
