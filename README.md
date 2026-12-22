@@ -21,6 +21,11 @@
   <img src="https://img.shields.io/badge/Freelance-FBBF24?style=for-the-badge&logo=fiverr&logoColor=04100C" alt="Freelance" />
 </p>
 
+<p align="center">
+  <a href="https://raw.githubusercontent.com/adilkhattak42201-del/adilkhattak42201-del/main/assets/cv.pdf"><img src="https://img.shields.io/badge/Download%20CV-PDF-036666?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=F8FAFC" alt="Download CV (PDF)" /></a>
+  <a href="https://github.com/adilkhattak42201-del/adilkhattak42201-del/blob/main/assets/cv.md"><img src="https://img.shields.io/badge/Read%20CV-Online-0F766E?style=for-the-badge&logo=markdown&logoColor=F8FAFC" alt="Read CV online" /></a>
+</p>
+
 <br/>
 
 <img src="./assets/h-about.svg" width="100%" alt="About Me" />
@@ -35,6 +40,30 @@ core_focus:          [Agentic AI, Voice AI, Machine Learning, NLP, Workflow Auto
 ask_me_about:        [n8n workflows, AI receptionists, Python, Pandas, Scikit-Learn]
 open_to:             Internships · Collaborations · Freelance automation projects
 ```
+
+<details>
+<summary><b>📄 CV at a glance — click to expand</b></summary>
+
+**Muhammad Adil** · AI & Data Science Engineering Student · Karachi, Pakistan
+📧 [adilkhattak42201@gmail.com](mailto:adilkhattak42201@gmail.com) · 📲 +92 340 2098948 (WhatsApp) · 🔗 [GitHub](https://github.com/adilkhattak42201-del) · [LinkedIn](https://www.linkedin.com/in/muhammad-adil-744b2a35a/) · [Fiverr](https://www.fiverr.com/adil_khan_42201)
+
+**Focus:** AI Agents · Agentic AI · Vapi Voice AI · n8n Automation · Machine Learning · NLP · Full-stack AI products
+
+| Education | Institute | Status |
+|---|---|---|
+| AI & Data Science Engineering | SZABIST ZABTech, Karachi (Batch Phase XVI) | In progress · certificate pending |
+| IT Training — Agentic AI & Python | Saylani Mass IT Training (SMIT), Karachi | In progress · certificate pending |
+| Intermediate (H.S.C) Commerce | Aisha Bawany Govt. College, Karachi (BIEK) | Completed 2022 |
+
+**Top skills:** Python · Pandas · NumPy · scikit-learn · TensorFlow / Keras · PyTorch · OpenCV / YOLOv8 · n8n · Vapi · Gemini / Groq / OpenAI APIs · FastAPI · Streamlit · Next.js · React · TypeScript · SQL / PostgreSQL / Supabase / SQLite · ReportLab
+
+**Languages:** Urdu (native) · English (working professional)
+
+**Availability:** Full-time roles · Internships · Freelance projects — remote or Karachi.
+
+📥 [Download full CV (PDF)](https://raw.githubusercontent.com/adilkhattak42201-del/adilkhattak42201-del/main/assets/cv.pdf) · 📝 [Read full CV online (Markdown)](https://github.com/adilkhattak42201-del/adilkhattak42201-del/blob/main/assets/cv.md)
+
+</details>
 
 <img src="./assets/pipeline.svg" width="100%" alt="How I build: data, Pandas and NumPy, machine learning and deep learning, agentic AI, n8n and WhatsApp automation, live product" />
 
@@ -77,7 +106,19 @@ open_to:             Internships · Collaborations · Freelance automation proje
 
 <img src="./assets/h-flagship.svg" width="100%" alt="Flagship Project Showcase — problem, solution, tech stack and real screenshots" />
 
-### 01 · ClassIQ AI — Institution Management System
+### 01 · AI Business Command Center — BI &amp; Automation Platform
+
+<p align="center">
+  <a href="https://github.com/adilkhattak42201-del/ai-business-command-center"><img src="./assets/business-showcase.png" width="100%" alt="AI Business Command Center — business overview dashboard with KPIs, charts and inventory health" /></a>
+</p>
+
+- **Problem:** Sales, inventory, expenses and customer data live in separate sheets — owners spot problems late and build reports by hand.
+- **Solution:** A FastAPI + Streamlit platform with deterministic KPI calculations, a multi-page dashboard, optional AI analyst, PDF reports and 7 n8n automation workflows.
+- **Key features:** Sales, profit &amp; expense KPIs · inventory alerts &amp; reorder recommendations · customer segmentation · invoice tracking &amp; business alerts · optional AI insights, copilot chat &amp; what-if simulator · ReportLab PDF reports · 7 importable n8n workflows · webhook-secret protected API · 72 automated tests passing in CI.
+- **Tech stack:** `Python` · `FastAPI` · `Streamlit` · `SQLAlchemy` · `SQLite` / `PostgreSQL` · `Pandas` · `Plotly` · `ReportLab` · `n8n` · `Gemini / OpenAI (optional)`
+- **Links:** [Repository](https://github.com/adilkhattak42201-del/ai-business-command-center) · [Screenshots](https://github.com/adilkhattak42201-del/ai-business-command-center#screenshots) · *local demo — screenshots use a synthetic demo dataset (fictional "Karachi Food House"); no real business data*
+
+### 02 · ClassIQ AI — Institution Management System
 
 <p align="center">
   <a href="https://github.com/adilkhattak42201-del/ClassIQ-AI"><img src="./assets/classiq-showcase.png" width="100%" alt="ClassIQ AI — dashboard analytics, student, fee and assessment modules" /></a>
@@ -89,7 +130,7 @@ open_to:             Internships · Collaborations · Freelance automation proje
 - **Tech stack:** `Python` · `Tkinter` · `SQLite` · `Pandas` · `OpenCV` · `InsightFace` · `scikit-image` · `ReportLab` · `PyMuPDF` · `openpyxl`
 - **Links:** [Repository](https://github.com/adilkhattak42201-del/ClassIQ-AI) · [Screenshots](https://github.com/adilkhattak42201-del/ClassIQ-AI/tree/main/screenshots) · *desktop app — run locally (no hosted live demo)*
 
-### 02 · Al-Shifa Clinic — AI Voice Receptionist "Ayesha"
+### 03 · Al-Shifa Clinic — AI Voice Receptionist "Ayesha"
 
 <p align="center">
   <a href="https://github.com/adilkhattak42201-del/al-shifa-clinic-ai-voice-receptionist"><img src="./assets/al-shifa-showcase.png" width="100%" alt="Al-Shifa Clinic AI voice receptionist — Urdu call transcript, Vapi assistant and n8n booking workflow" /></a>
@@ -101,7 +142,7 @@ open_to:             Internships · Collaborations · Freelance automation proje
 - **Tech stack:** `Vapi` · `n8n` · `Deepgram Nova 3` · `GPT-4.1 mini` · `Google Calendar` · `Google Sheets` · `Web SDK`
 - **Links:** [Repository](https://github.com/adilkhattak42201-del/al-shifa-clinic-ai-voice-receptionist) · [Demo video (4:18)](https://github.com/adilkhattak42201-del/al-shifa-clinic-ai-voice-receptionist/blob/main/images/al-shifa-voice-demo.mp4) · *self-hosted flow — setup guide in repo*
 
-### 03 · Spice Route — AI-Powered Restaurant Storefront &amp; WhatsApp Ordering Agent
+### 04 · Spice Route — AI-Powered Restaurant Storefront &amp; WhatsApp Ordering Agent
 
 <p align="center"><sub>🟢 Live showcase preview above — <a href="https://spice-route-six.vercel.app"><b>spice-route-six.vercel.app</b></a></sub></p>
 
@@ -111,17 +152,20 @@ open_to:             Internships · Collaborations · Freelance automation proje
 - **Tech stack:** `Next.js 16` · `React 19` · `TypeScript` · `Tailwind CSS` · `Supabase (PostgreSQL)` · `Gemini API` · `WhatsApp Business API`
 - **Links:** [Live demo](https://spice-route-six.vercel.app) · [Repository](https://github.com/adilkhattak42201-del/spice-route) · [Screenshots](https://github.com/adilkhattak42201-del/spice-route/tree/master/docs/screenshots)
 
-### 04 · AI Business Command Center — BI &amp; Automation Platform
+### 📦 Core Repositories — quick index
 
-<p align="center">
-  <a href="https://github.com/adilkhattak42201-del/ai-business-command-center"><img src="./assets/business-showcase.png" width="100%" alt="AI Business Command Center — business overview dashboard with KPIs, charts and inventory health" /></a>
-</p>
+| Repository | What it is | Stack | Status |
+|---|---|---|---|
+| [ClassIQ-AI](https://github.com/adilkhattak42201-del/ClassIQ-AI) | Institution management desktop suite | Python · Tkinter · SQLite · OpenCV | ✅ Built |
+| [al-shifa-clinic-ai-voice-receptionist](https://github.com/adilkhattak42201-del/al-shifa-clinic-ai-voice-receptionist) | Urdu AI voice receptionist with real calendar booking | Vapi · n8n · Google Calendar / Sheets | ✅ Built |
+| [spice-route](https://github.com/adilkhattak42201-del/spice-route) | Live restaurant storefront + WhatsApp ordering agent | Next.js · Supabase · Gemini API | 🟢 Live |
+| [ai-business-command-center](https://github.com/adilkhattak42201-del/ai-business-command-center) | BI, PDF reporting & n8n automation platform | FastAPI · Streamlit · n8n | ✅ Built · 72 tests |
+| [saylani-dastar-khan-n8n-ai-agent](https://github.com/adilkhattak42201-del/saylani-dastar-khan-n8n-ai-agent) | Bilingual (English / Urdu / Roman Urdu) ordering agent | n8n · Groq · WhatsApp API | ✅ Built |
+| [super-ai-assistant](https://github.com/adilkhattak42201-del/super-ai-assistant) | Multi-model AI chat + document RAG platform | Streamlit · RAG · Gemini / OpenAI | 🟣 Phase 6 |
+| [nova-job-hunter-ai](https://github.com/adilkhattak42201-del/nova-job-hunter-ai) | Autonomous job discovery & application agent | Python · Streamlit · Gmail API · Gemini | ✅ Built |
+| [markhor-ai-security-guard](https://github.com/adilkhattak42201-del/markhor-ai-security-guard) | Local-only Windows security guardian | Python · VirusTotal · Gmail API | 🟡 In progress |
 
-- **Problem:** Sales, inventory, expenses and customer data live in separate sheets — owners spot problems late and build reports by hand.
-- **Solution:** A FastAPI + Streamlit platform with deterministic KPI calculations, a multi-page dashboard, optional AI analyst, PDF reports and 7 n8n automation workflows.
-- **Key features:** Sales, profit &amp; expense KPIs · inventory alerts &amp; reorder recommendations · customer segmentation · invoice tracking &amp; business alerts · optional AI insights, copilot chat &amp; what-if simulator · ReportLab PDF reports · 7 importable n8n workflows · webhook-secret protected API · 72 automated tests passing in CI.
-- **Tech stack:** `Python` · `FastAPI` · `Streamlit` · `SQLAlchemy` · `SQLite` / `PostgreSQL` · `Pandas` · `Plotly` · `ReportLab` · `n8n` · `Gemini / OpenAI (optional)`
-- **Links:** [Repository](https://github.com/adilkhattak42201-del/ai-business-command-center) · [Screenshots](https://github.com/adilkhattak42201-del/ai-business-command-center#screenshots) · *local demo — screenshots use a synthetic demo dataset (fictional "Karachi Food House"); no real business data*
+<p align="center"><sub>📂 Browse all <a href="https://github.com/adilkhattak42201-del?tab=repositories"><b>35 public repositories</b></a> — ML notebooks, coursework and experiments included.</sub></p>
 
 <br/>
 
@@ -338,6 +382,39 @@ open_to:             Internships · Collaborations · Freelance automation proje
   </picture>
 </p>
 <p align="center"><sub>🐍 Contribution snake (light + dark) — refreshed daily and on every push by <a href="https://github.com/adilkhattak42201-del/adilkhattak42201-del/blob/main/.github/workflows/snake.yml">GitHub Actions</a> to the <code>output</code> branch.</sub></p>
+
+<br/>
+
+<img src="./assets/h-services.svg" width="100%" alt="Services — what I can build for you: AI agents, voice AI, n8n automation, BI dashboards, machine learning and desktop systems" />
+
+<table>
+  <tr>
+    <td width="34%"><b>🤖 AI Agents &amp; Chatbots</b><br/><sub>WhatsApp / Telegram / web agents with function calling, RAG and human handoff.</sub></td>
+    <td><sub>Restaurants, clinics and small businesses that lose enquiries in DMs and phone calls.</sub></td>
+  </tr>
+  <tr>
+    <td><b>🎙️ Voice AI Receptionists</b><br/><sub>Vapi + n8n agents in Urdu and English that answer calls and book real appointments.</sub></td>
+    <td><sub>Clinics, salons and service businesses that need 24/7 call handling.</sub></td>
+  </tr>
+  <tr>
+    <td><b>🔁 n8n Workflow Automation</b><br/><sub>Data collection, scheduled reports, alerts and Gmail / Sheets / CRM integrations.</sub></td>
+    <td><sub>Operations and reporting teams doing repetitive manual work.</sub></td>
+  </tr>
+  <tr>
+    <td><b>📊 Business Dashboards &amp; BI</b><br/><sub>FastAPI + Streamlit dashboards, KPI engines, PDF reports and an optional AI analyst.</sub></td>
+    <td><sub>Owners and managers who need one clear view of sales, stock and customers.</sub></td>
+  </tr>
+  <tr>
+    <td><b>🧠 Machine Learning &amp; Data</b><br/><sub>EDA, classification, forecasting, NLP and computer vision with honest evaluation.</sub></td>
+    <td><sub>Research, coursework and product teams that need models they can trust.</sub></td>
+  </tr>
+  <tr>
+    <td><b>🖥️ Desktop Management Systems</b><br/><sub>Python / Tkinter apps with SQLite, PDF reports and optional face-recognition attendance.</sub></td>
+    <td><sub>Schools and academies still running on registers and spreadsheets.</sub></td>
+  </tr>
+</table>
+
+<p align="center"><sub>💬 Have a different problem? Describe it and I'll design the automation — <a href="https://www.fiverr.com/adil_khan_42201"><b>Fiverr</b></a> · <a href="mailto:adilkhattak42201@gmail.com"><b>Email</b></a></sub></p>
 
 <br/>
 
