@@ -164,6 +164,7 @@ open_to:             Internships · Collaborations · Freelance automation proje
 | [super-ai-assistant](https://github.com/adilkhattak42201-del/super-ai-assistant) | Multi-model AI chat + document RAG platform | Streamlit · RAG · Gemini / OpenAI | 🟣 Phase 6 |
 | [nova-job-hunter-ai](https://github.com/adilkhattak42201-del/nova-job-hunter-ai) | Autonomous job discovery & application agent | Python · Streamlit · Gmail API · Gemini | ✅ Built |
 | [markhor-ai-security-guard](https://github.com/adilkhattak42201-del/markhor-ai-security-guard) | Local-only Windows security guardian | Python · VirusTotal · Gmail API | 🟡 In progress |
+| [bloodlink-ai](https://github.com/adilkhattak42201-del/bloodlink-ai) | Karachi blood donor finder with Gemini form filling & WhatsApp matching | Streamlit · Gemini API · SQLite · openpyxl | ✅ Built (Hackathon) |
 
 <p align="center"><sub>📂 Browse all <a href="https://github.com/adilkhattak42201-del?tab=repositories"><b>35 public repositories</b></a> — ML notebooks, coursework and experiments included.</sub></p>
 
@@ -183,6 +184,10 @@ open_to:             Internships · Collaborations · Freelance automation proje
   <tr>
     <td width="50%"><a href="https://github.com/adilkhattak42201-del/Sentiment-Analysis"><img src="./assets/p-sentiment.svg" width="100%" alt="Sentiment Analysis (Built)" /></a></td>
     <td width="50%"><a href="https://github.com/adilkhattak42201-del/Time-Series-Analysis"><img src="./assets/p-timeseries.svg" width="100%" alt="Time Series Analysis (Built)" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/adilkhattak42201-del/bloodlink-ai"><img src="./assets/p-bloodlink.svg" width="100%" alt="BloodLink AI — Karachi Blood Donor Network (Built)" /></a></td>
+    <td width="50%"></td>
   </tr>
 </table>
 
