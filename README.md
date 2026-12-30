@@ -152,6 +152,18 @@ open_to:             Internships · Collaborations · Freelance automation proje
 - **Tech stack:** `Next.js 16` · `React 19` · `TypeScript` · `Tailwind CSS` · `Supabase (PostgreSQL)` · `Gemini API` · `WhatsApp Business API`
 - **Links:** [Live demo](https://spice-route-six.vercel.app) · [Repository](https://github.com/adilkhattak42201-del/spice-route) · [Screenshots](https://github.com/adilkhattak42201-del/spice-route/tree/master/docs/screenshots)
 
+### 05 · LifeLink Pakistan — Blood Coordination Platform
+
+<p align="center">
+  <a href="https://github.com/adilkhattak42201-del/lifelink-pakistan"><img src="./assets/lifelink-showcase.png" width="100%" alt="LifeLink Pakistan — local blood coordination platform with requests, donors, hospitals, inventory and tracking" /></a>
+</p>
+
+- **Problem:** Blood donation coordination is often fragmented across calls and messages, making urgent requests, donor follow-up, and status tracking difficult.
+- **Solution:** A local-first Streamlit + SQLite platform for managing blood requests, donor registration, hospital/blood-bank directories, inventory, request tracking, notifications, and staff roles in one place.
+- **Key features:** Emergency request flow with tracking token + phone last-4 verification · 8-step request tracking with status history · donor network with masked contact workflow (test-safe by default) · hospital/blood-bank directory and inventory management · Super Admin / Hospital Staff / Blood Bank Staff roles · audit log + backup + Excel export · English, Urdu (RTL) and Roman Urdu support.
+- **Tech stack:** `Python` · `Streamlit` · `SQLite` · `Google Gemini (optional)` · `openpyxl` · `pywebview`
+- **Links:** [Repository](https://github.com/adilkhattak42201-del/lifelink-pakistan) · *local app / demo-safe setup (no real patient data)*
+
 ### 📦 Core Repositories — quick index
 
 | Repository | What it is | Stack | Status |
